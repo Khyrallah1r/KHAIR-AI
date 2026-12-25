@@ -36,6 +36,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun KhairApp(vault: SecretVault, store: ChatStore) {
     val scope = rememberCoroutineScope()
